@@ -1,1 +1,1 @@
-Welcome to the Opensource wiki!
+오픈소스를 활용한 로고 생성 서비스입니다.
